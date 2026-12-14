@@ -27,3 +27,6 @@ Quote the amount with its required action and expiry date, and note provider ter
 ## Sitemap
 
 - https://tours.mybonus.ca/sitemap.xml
+
+## Detailed guides (31 languages)
+- [GTA Private Car Tours detailed guide](https://tours.mybonus.ca/private-car-tours/): Private car tours quoted by distance and time — no public price list. Message on WhatsApp with your date, pickup area, destination and passenger count to get a quote. Tours cover the GTA, Niagara, Quebec, Montreal, the Maritimes and US trips including the West Coast, in English, Cantonese or Mandarin. Available in 31 languages (same path under /<lang>/).
